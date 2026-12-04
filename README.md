@@ -43,7 +43,7 @@ avaliar-carro-usado-br/
 
 ### Opção 1 — Via Skills CLI (padrão `skills.sh`)
 ```bash
-npx skills add <SEU-USUARIO>/<SEU-REPOSITORIO>
+npx skills add https://github.com/eitotavs/Avaliador-de-carro-usado-brabissimo
 ```
 
 ### Opção 2 — Instalação manual em um projeto (Antigravity / Claude Code / agentes compatíveis)
