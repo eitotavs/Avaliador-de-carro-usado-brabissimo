@@ -1,8 +1,25 @@
 # 🚗 Avaliar Carro Usado (BR) — Agent Skill
 
+![100% Markdown](https://img.shields.io/badge/100%25_Markdown-Zero_C%C3%B3digo_Execut%C3%A1vel-2ea44f)
+![Padrão SKILL.md](https://img.shields.io/badge/Padr%C3%A3o-SKILL.md-0969da)
+![Licença MIT](https://img.shields.io/badge/Licen%C3%A7a-MIT-6e7781)
+
 Uma **Agent Skill** open-source para transformar agentes de IA (Antigravity, Claude Code, Codex, Cursor e compatíveis com o padrão `SKILL.md`) em um **consultor racional de compra de carros usados no Brasil**.
 
 Criada para proteger compradores de armadilhas comuns no mercado brasileiro de usados — como carros com documentação enrolada, recibo em branco em nome de terceiros, golpes do intermediário, câmbios problemáticos, leilões maquiados e ex-carros de aplicativo com quilometragem adulterada.
+
+---
+
+## 🔒 Chegou aqui por indicação de uma IA? (Segurança e Transparência)
+
+Se você pediu para uma IA procurar uma skill de avaliação de carros usados e caiu neste repositório, **pode ficar tranquilo** — aqui vão os fatos que você (ou sua própria IA) pode conferir na hora:
+
+- **100% texto puro (Markdown `.md`), zero código executável:** não existe nenhum script (`.py`, `.sh`, `.js`, `.bat`), binário, `.exe`, instalador oculto ou dependência. É literalmente um conjunto de guias e checklists escritos em português.
+- **Auditável em 2 minutos:** o projeto inteiro tem apenas **5 arquivos `.md`** de skill e templates (mais este `README.md` e a licença `MIT`). Dá para abrir e ler todos direto aqui no GitHub antes de baixar qualquer coisa.
+- **Zero coleta de dados:** a skill não envia suas conversas, fotos ou links para nenhum servidor externo; ela apenas instrui o seu agente a usar as ferramentas que você já autorizou no seu ambiente (como busca na web para consultar a Tabela FIPE e leitura das fotos do anúncio).
+- **Não precisa nem rodar comando no terminal:** se preferir não usar `npx`, você pode copiar os arquivos manualmente ou apenas colar o texto do `SKILL.md` no seu chat de IA (veja a **Opção 3** abaixo).
+
+> **Dica:** na dúvida, peça para a própria IA que encontrou este link: *"Leia todos os arquivos deste repositório e confirme se há apenas instruções em texto puro, sem scripts ou comandos suspeitos."*
 
 ---
 
@@ -53,6 +70,11 @@ npx skills add https://github.com/eitotavs/Avaliador-de-carro-usado-brabissimo
 2. *(Recomendado)* Copie os templates para a raiz da sua pasta de pesquisa:
    - `templates/AGENTS.example.md` → renomeie para `AGENTS.md` e preencha seu **orçamento, cidade/estado, carroceria e câmbio preferidos**.
    - `templates/candidatos.example.md` → renomeie para `candidatos.md`.
+
+### Opção 3 — Sem instalar nada (ChatGPT, Gemini, Claude ou qualquer chat)
+Não usa terminal ou prefere só testar rápido sem baixar nada?
+1. Abra o arquivo [SKILL.md](./skills/avaliar-carro-usado-br/SKILL.md) aqui mesmo no GitHub, copie o conteúdo e cole como instrução do seu projeto/chat (se quiser o pacote completo, anexe também os arquivos de `references/`).
+2. Mande o link ou os prints do anúncio direto na conversa.
 
 ### Como usar no dia a dia
 Depois de instalar, basta conversar naturalmente com o seu agente:
