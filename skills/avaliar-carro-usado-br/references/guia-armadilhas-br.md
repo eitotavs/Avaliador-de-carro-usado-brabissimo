@@ -16,6 +16,8 @@ Referência de apoio para triagem de anúncios, documentação, golpes e mecâni
 
 ## 2. Golpes Mais Comuns (OLX, Facebook Marketplace, Webmotors)
 
+> Para o manual aprofundado de golpes, práticas de marreteiros/picaretas, maquiagem mecânica, malandragens de lojas e checklist de pagamento seguro, consulte [guia-golpes-e-aproveitadores.md](./guia-golpes-e-aproveitadores.md).
+
 - **Golpe do Intermediário (Clonagem de anúncio):**
   - Um golpista copia fotos de um anúncio real, anuncia bem mais barato e diz ao comprador que o carro é de um "parente/sócio/funcionário" — pedindo para **não falar sobre valores** durante a visita. Na hora do pagamento, o comprador faz o PIX para a conta do golpista e o dono real não entrega o carro.
   - **Regra de defesa:** Sempre converse abertamente sobre preço com quem mostra o carro e **jamais transfira dinheiro para conta de pessoa diferente do proprietário que consta no documento**.

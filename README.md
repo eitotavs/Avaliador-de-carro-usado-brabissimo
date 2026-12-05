@@ -30,7 +30,8 @@ avaliar-carro-usado-br/
 │   └── avaliar-carro-usado-br/
 │       ├── SKILL.md                           # Protocolo principal da skill
 │       └── references/
-│           ├── guia-armadilhas-br.md          # Golpes, câmbios problemáticos, leilão e doc no Brasil
+│           ├── guia-armadilhas-br.md          # Documentação, leilão, ex-app e câmbios problemáticos
+│           ├── guia-golpes-e-aproveitadores.md # Golpes, marreteiros, maquiagem mecânica e malandragens de loja
 │           └── checklist-presencial.md        # Checklist completo para levar no dia da visita
 └── templates/
     ├── AGENTS.example.md                      # Template para definir seu orçamento e preferências

@@ -25,7 +25,8 @@ Antes de emitir recomendações ou vereditos finais:
    - **Cidade/estado e uso principal** (urbano, estrada, família, trabalho, clima quente);
    - **Preferência de carroceria** (hatch, sedã, perua, SUV, picape) e **câmbio** (manual ou automático).
 3. Consulte os materiais de referência conforme necessário:
-   - [guia-armadilhas-br.md](./references/guia-armadilhas-br.md) — golpes comuns, riscos documentais, leilões, sinais de ex-aplicativo e câmbios/conjuntos problemáticos.
+   - [guia-armadilhas-br.md](./references/guia-armadilhas-br.md) — riscos documentais, leilões, sinais de ex-aplicativo e câmbios/conjuntos problemáticos.
+   - [guia-golpes-e-aproveitadores.md](./references/guia-golpes-e-aproveitadores.md) — golpes clássicos (intermediário, sinal, carro NP, dublê, anúncio isca), práticas de marreteiros/picaretas, maquiagem mecânica, malandragens de lojas e protocolo seguro de pagamento.
    - [checklist-presencial.md](./references/checklist-presencial.md) — checklist completo para o dia da visita e test-drive.
 
 ---
@@ -67,7 +68,7 @@ Extraia e organize:
 - **Alerta de anomalia:** Preço **mais de 15% abaixo da FIPE** exige suspeita imediata de problema oculto (documentação irregular, leilão, sinistro, defeito mecânico caro ou golpe) até prova em contrário.
 
 ### Passo 3 — Varredura de Red Flags (Eliminatórios vs. Atenção)
-Consulte [guia-armadilhas-br.md](./references/guia-armadilhas-br.md) quando necessário e classifique claramente:
+Consulte [guia-armadilhas-br.md](./references/guia-armadilhas-br.md) e [guia-golpes-e-aproveitadores.md](./references/guia-golpes-e-aproveitadores.md) quando necessário e classifique claramente:
 
 - **🚫 Eliminatórios (descartar imediatamente, salvo exceção muito justificada):**
   - Carro em nome de terceiro não localizado, recibo em branco sem transferência viável ou "só pra rodar".
