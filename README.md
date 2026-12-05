@@ -8,14 +8,14 @@ Criada para proteger compradores de armadilhas comuns no mercado brasileiro de u
 
 ## ✨ O que essa skill faz
 
-Sempre que você enviar um **link de anúncio** (Facebook Marketplace, OLX, Webmotors, iCarros, Mercado Livre, Instagram), **print** ou **texto descritivo**, o agente segue um protocolo estruturado:
+Sempre que você enviar um **link de anúncio** (Facebook Marketplace, OLX, Webmotors, Mobiauto, Mercado Livre, Instagram), **print** ou **texto descritivo**, o agente segue um protocolo estruturado:
 
 1. **Coleta completa:** extrai ficha técnica, preço, tempo anunciado, histórico de queda de preço, perfil do vendedor e faz leitura visual das fotos.
 2. **Cruzamento com a Tabela FIPE:** compara o preço pedido com a FIPE atualizada e dispara alerta automático para descontos suspeitos (>15% abaixo da FIPE).
-3. **Varredura de Red Flags (Eliminatórios vs. Atenção):** identifica riscos graves de documentação (gravame, Renajud, terceiro não localizado, consórcio), mecânica (câmbios problemáticos, crônicos do modelo) e golpes.
-4. **Estimativa de "Custo na Chave":** soma preço + débitos + transferência/vistoria estadual + revisão inicial ("revisão zero") + lembrete de cotação de seguro.
+3. **Varredura de Red Flags e Aproveitadores:** identifica golpes (intermediário, sinal antecipado, carro NP, consórcio isca, dublê), práticas de marreteiros/lojas (maquiagem mecânica, volta de km, carro consignado, mito da "garantia só motor e caixa" no CDC), recalls bloqueantes no SENATRAN e câmbios problemáticos.
+4. **Estimativa de "Custo na Chave":** soma preço + débitos + cautelar/mecânico + transferência estadual + revisão inicial ("revisão zero") + alertas de IPVA, recall e seguro/terceiros.
 5. **Veredito objetivo:** classifica em **🟢 VALE VISITAR**, **🟡 INVESTIGAR ANTES** ou **🔴 DESCARTAR**.
-6. **Ação prática:** gera **perguntas prontas para mandar no WhatsApp** ao vendedor e pontos específicos daquele modelo para inspecionar ao vivo.
+6. **Ação prática:** gera **roteiro de contato em 2 etapas para WhatsApp** e pontos específicos daquele modelo para inspecionar ao vivo (incluindo DOT de pneus, motor frio, CRV papel vs. ATPV-e e termo de entrega).
 7. **Memória comparativa:** registra cada carro analisado (incluindo os descartados) numa tabela `candidatos.md` para evitar retrabalho.
 
 ---
@@ -30,8 +30,7 @@ avaliar-carro-usado-br/
 │   └── avaliar-carro-usado-br/
 │       ├── SKILL.md                           # Protocolo principal da skill
 │       └── references/
-│           ├── guia-armadilhas-br.md          # Documentação, leilão, ex-app e câmbios problemáticos
-│           ├── guia-golpes-e-aproveitadores.md # Golpes, marreteiros, maquiagem mecânica e malandragens de loja
+│           ├── guia-armadilhas-br.md          # Golpes, marreteiros, maquiagem mecânica, lojas, leilão e câmbios
 │           └── checklist-presencial.md        # Checklist completo para levar no dia da visita
 └── templates/
     ├── AGENTS.example.md                      # Template para definir seu orçamento e preferências

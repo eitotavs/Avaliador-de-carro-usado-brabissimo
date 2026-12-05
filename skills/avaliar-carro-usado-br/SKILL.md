@@ -2,12 +2,12 @@
 name: avaliar-carro-usado-br
 description: >-
   Avalia anúncios de carros usados no Brasil (Facebook Marketplace, OLX, Webmotors,
-  iCarros, Mercado Livre, Instagram ou prints/textos) sob a ótica de compra racional,
-  cruzando Tabela FIPE, riscos documentais, sinais de golpe, problemas crônicos,
-  custo real pós-compra e perguntas para o vendedor. Use sempre que o usuário enviar
-  um link, print ou descrição de veículo à venda, pedir comparação entre modelos
-  usados, solicitar recomendações dentro de um orçamento ou quiser atualizar sua
-  lista de carros candidatos.
+  Mobiauto, Mercado Livre, Instagram ou prints/textos) sob a ótica de compra racional,
+  cruzando Tabela FIPE, riscos documentais, sinais de golpe/aproveitadores, problemas
+  crônicos, custo real pós-compra e roteiro de perguntas para o vendedor. Use sempre
+  que o usuário enviar um link, print ou descrição de veículo à venda, pedir comparação
+  entre modelos usados, solicitar recomendações dentro de um orçamento ou quiser
+  atualizar sua lista de carros candidatos.
 ---
 
 # Consultor de Compra de Carro Usado no Brasil (Compra Racional)
@@ -25,8 +25,7 @@ Antes de emitir recomendações ou vereditos finais:
    - **Cidade/estado e uso principal** (urbano, estrada, família, trabalho, clima quente);
    - **Preferência de carroceria** (hatch, sedã, perua, SUV, picape) e **câmbio** (manual ou automático).
 3. Consulte os materiais de referência conforme necessário:
-   - [guia-armadilhas-br.md](./references/guia-armadilhas-br.md) — riscos documentais, leilões, sinais de ex-aplicativo e câmbios/conjuntos problemáticos.
-   - [guia-golpes-e-aproveitadores.md](./references/guia-golpes-e-aproveitadores.md) — golpes clássicos (intermediário, sinal, carro NP, dublê, anúncio isca), práticas de marreteiros/picaretas, maquiagem mecânica, malandragens de lojas e protocolo seguro de pagamento.
+   - [guia-armadilhas-br.md](./references/guia-armadilhas-br.md) — golpes clássicos (intermediário, sinal, carro NP, consórcio isca, dublê), práticas de marreteiros/lojas (maquiagem mecânica, volta de km, carro consignado, CDC), recalls SENATRAN, leilões, câmbios problemáticos e protocolo seguro de pagamento.
    - [checklist-presencial.md](./references/checklist-presencial.md) — checklist completo para o dia da visita e test-drive.
 
 ---
@@ -36,7 +35,7 @@ Antes de emitir recomendações ou vereditos finais:
 Utilize as ferramentas disponíveis no seu ambiente para fundamentar cada etapa (nunca invente valores de FIPE nem dados que não viu no anúncio):
 
 1. **Navegador / Web Browser (se disponível):**
-   - Ao receber um link de anúncio (Facebook Marketplace, OLX, Webmotors, iCarros, Mercado Livre, etc.), abra a página, expanda a descrição completa (*"Ver mais"*), percorra a galeria de fotos e colete tempo de anúncio, histórico de redução de preço, localização e perfil do vendedor.
+   - Ao receber um link de anúncio (Facebook Marketplace, OLX, Webmotors, Mobiauto, Mercado Livre, etc.), abra a página, expanda a descrição completa (*"Ver mais"*), percorra a galeria de fotos e colete tempo de anúncio, histórico de redução de preço, localização e perfil do vendedor.
    - **Regra estrita:** Nunca tente burlar tela de login, paywall ou CAPTCHA. Se a página exigir login (comum no Facebook), pause, peça ao usuário para fazer login no navegador (ou enviar prints/texto) e continue a partir daí.
 2. **Leitura de imagens / prints:**
    - Examine fotos do anúncio ou prints enviados pelo usuário buscando: alinhamento de portas/capô/porta-malas, diferença de tonalidade de pintura, desgaste incompatível com a km (volante, pedais, manopla, bancos), luzes no painel, pneus, placa e omissões suspeitas (falta de fotos da traseira, motor, interior ou painel ligado).
@@ -68,7 +67,7 @@ Extraia e organize:
 - **Alerta de anomalia:** Preço **mais de 15% abaixo da FIPE** exige suspeita imediata de problema oculto (documentação irregular, leilão, sinistro, defeito mecânico caro ou golpe) até prova em contrário.
 
 ### Passo 3 — Varredura de Red Flags (Eliminatórios vs. Atenção)
-Consulte [guia-armadilhas-br.md](./references/guia-armadilhas-br.md) e [guia-golpes-e-aproveitadores.md](./references/guia-golpes-e-aproveitadores.md) quando necessário e classifique claramente:
+Consulte [guia-armadilhas-br.md](./references/guia-armadilhas-br.md) quando necessário e classifique claramente:
 
 - **🚫 Eliminatórios (descartar imediatamente, salvo exceção muito justificada):**
   - Carro em nome de terceiro não localizado, recibo em branco sem transferência viável ou "só pra rodar".
@@ -87,21 +86,22 @@ Consulte [guia-armadilhas-br.md](./references/guia-armadilhas-br.md) e [guia-gol
 
 ### Passo 4 — Estimativa de Custo Real ("Custo na Chave")
 Quando o carro **não** for descarte imediato, estime o desembolso total real:
-- Preço do anúncio
+- Preço do anúncio (e faixa realista de negociação à vista)
 - (+) Débitos pendentes informados (se houver)
-- (+) Transferência / vistoria no DETRAN estadual (estimativa de faixa)
-- (+) Revisão pós-compra ("revisão zero": óleo, filtros, fluidos, freios e correia dentada se aplicável)
-- (+) Lembrete explícito de **cotar o seguro antes de fechar negócio**.
+- (+) Consulta de placa + vistoria cautelar independente + avaliação em mecânico (elevador/scanner)
+- (+) Transferência / vistoria no DETRAN estadual (e placa Mercosul, se ainda for cinza)
+- (+) Revisão pós-compra ("revisão zero": óleo, filtros, fluidos, freios e correia dentada por km ou tempo se aplicável)
+- (+) Lembretes explícitos: checar **recall pendente no portal SENATRAN/CDT** (bloqueia licenciamento/transferência se aberto >1 ano), considerar **IPVA do próximo exercício** (e eventual isenção estadual por idade de fabricação) e **cotar seguro/terceiros (RCF-V)** antes de fechar negócio.
 
 ### Passo 5 — Veredito e Próximos Passos
 Emita sempre um veredito claro em destaque:
-- **🟢 VALE VISITAR** — Alinhado ao perfil e orçamento, preço coerente com a FIPE, sem red flags graves.
-- **🟡 INVESTIGAR ANTES** — Pode ser bom negócio, mas há pontos críticos para esclarecer com o vendedor e validar por consulta de placa antes de sair de casa.
+- **🟢 VALE VISITAR** — Alinhado ao perfil e orçamento, preço coerente com a FIPE, documentação/km transparentes e sem red flags graves.
+- **🟡 INVESTIGAR ANTES** — Pode ser bom negócio, mas há pontos críticos (km muito baixa sem comprovação, fotos omitidas, preço acima do alvo, luz no painel, etc.) para esclarecer com o vendedor e validar por consulta de placa/recall antes de sair de casa.
 - **🔴 DESCARTAR** — Risco documental, mecânico ou financeiro elevado; não compensa o risco nem o tempo.
 
 Se o veredito for **🟢** ou **🟡**, inclua obrigatoriamente:
-1. **3 a 5 perguntas prontas para copiar e enviar no WhatsApp** ao vendedor (educadas e diretas: nome no documento, placa para consulta prévia, histórico de leilão/sinistro/aplicativo, comprovantes de manutenção, motivo da venda e se aceita vistoria cautelar).
-2. **Pontos específicos daquele modelo/ano para verificar ao vivo** (além do [checklist-presencial.md](./references/checklist-presencial.md)).
+1. **Roteiro de contato em 2 etapas para WhatsApp/chat** (Etapa 1 leve: titularidade, tempo de posse, placa e aceite de cautelar — sem pedir Renavam de cara para não assustar particulares; Etapa 2 pós-retorno: Renavam, fotos faltantes e visita de dia com motor frio).
+2. **Pontos específicos daquele modelo/ano para verificar ao vivo** (crônicos, recalls, código DOT dos pneus e itens do [checklist-presencial.md](./references/checklist-presencial.md)).
 
 ### Passo 6 — Atualização do Histórico (`candidatos.md`)
 Se `candidatos.md` existir no projeto, adicione uma nova linha padronizada:
